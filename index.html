@@ -3,17 +3,43 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFC62B">
 <title>Toko Sembako Kita, Driyorejo Gresik</title>
-<meta name="description" content="Toko Sembako Kita di Driyorejo, Gresik. Beras, Minyak, Telur, Gula, Gas LPG, Air Galon dan Kebutuhan Harian Lainnya. Buka setiap hari 06;00 sampai 21:00. Pengiriman gratis, S&K berlaku.">
+<meta name="description" content="Toko Sembako Kita di Driyorejo, Gresik. Beras, minyak, telur, gula, gas LPG, air galon dan kebutuhan harian lainnya. Buka setiap hari 06:00 sampai 21:00. Pengiriman gratis, S&K berlaku.">
 <meta property="og:title" content="Toko Sembako Kita, Driyorejo Gresik">
-<meta property="og:description" content="Beras, Minyak, Gas LPG, dan Air Galon. Pesan Lewat WhatsApp, Kami Antar, S&K Berlaku.">
+<meta property="og:description" content="Beras, minyak, gas LPG, dan air galon. Pesan lewat WhatsApp, kami antar.">
 <meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23FFC62B'/%3E%3Ctext x='32' y='47' font-size='42' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' fill='%23A31F17'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GroceryStore",
+  "name": "Toko Sembako Kita",
+  "telephone": "+6289653793837",
+  "paymentAccepted": "Tunai, Transfer, QRIS",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "The Fazza DV 20 No. 18, Mojosarirejo, Driyorejo",
+    "addressLocality": "Gresik",
+    "addressRegion": "Jawa Timur",
+    "postalCode": "61177",
+    "addressCountry": "ID"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "06:00",
+    "closes": "21:00"
+  }
+}
+</script>
 <style>
   :root{--kuning:#FFC62B;--merah:#A31F17;--tinta:#1A2330;--abu:#F5F5F2;--wa:#167A43}
   *{box-sizing:border-box}
+  [hidden]{display:none!important}
   html{-webkit-text-size-adjust:100%}
   body{margin:0;font-family:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
     color:var(--tinta);background:#fff;line-height:1.6;font-size:17px;padding-bottom:88px}
@@ -30,21 +56,27 @@
     border-radius:999px;font-size:15px;margin:0 0 22px}
   .aksi{display:grid;gap:10px;max-width:420px;margin:0 auto}
 
-  .btn{display:block;padding:14px 18px;border-radius:10px;font-weight:700;
-    text-decoration:none;text-align:center;font-size:18px}
-  .btn-wa{background:var(--wa);color:#fff}
+  .btn{display:block;width:100%;padding:14px 18px;border-radius:10px;font-weight:700;font-family:inherit;
+    text-decoration:none;text-align:center;font-size:18px;cursor:pointer}
+  .btn-wa{background:var(--wa);color:#fff;border:2px solid var(--wa)}
   .btn-peta{background:#fff;color:var(--tinta);border:2px solid var(--tinta)}
-  a:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
 
   main section{max-width:640px;margin:0 auto;padding:34px 20px 6px}
   h2{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:26px;margin:0 0 14px}
 
-  .daftar{list-style:none;margin:0;padding:6px 18px;background:var(--abu);border-radius:12px}
-  .daftar li{display:flex;align-items:baseline;gap:12px;padding:11px 0;border-bottom:2px dotted #b9b9b0}
+  .foto{margin:0;max-width:640px;margin:0 auto;padding:24px 20px 0}
+  .foto img{display:block;width:100%;max-height:340px;object-fit:cover;border-radius:12px;border:3px solid var(--tinta)}
+
+  .daftar{list-style:none;margin:0;padding:2px 18px;background:var(--abu);border-radius:12px}
+  .daftar li{display:flex;align-items:center;gap:12px;border-bottom:2px dotted #b9b9b0}
   .daftar li:last-child{border-bottom:0}
-  .daftar li::before{content:"";flex:none;width:16px;height:16px;border:2px solid var(--tinta);
-    border-radius:3px;transform:translateY(2px)}
-  .daftar small{margin-left:auto;color:#4a5560;font-size:14px;text-align:right}
+  .daftar li::before{content:"";flex:none;width:16px;height:16px;border:2px solid var(--tinta);border-radius:3px}
+  .daftar a{flex:1;display:flex;align-items:center;gap:12px;padding:12px 0;color:inherit;text-decoration:none}
+  .daftar a::after{content:"Pesan";margin-left:auto;flex:none;font-size:14px;font-weight:700;
+    color:var(--wa);border:2px solid var(--wa);padding:0 12px;border-radius:999px}
+  .daftar a.tanya::after{content:"Tanya"}
+  .daftar small{display:block;color:#4a5560;font-size:14px;line-height:1.3}
 
   .layanan{margin:0;display:grid;grid-template-columns:110px 1fr;border-bottom:2px solid var(--tinta)}
   .layanan dt{font-weight:700;padding:12px 0;border-top:2px solid var(--tinta)}
@@ -57,6 +89,8 @@
 
   address{font-style:normal}
   .peta iframe{width:100%;height:260px;border:0;border-radius:12px;margin:14px 0 12px;background:var(--abu)}
+
+  .bagikan{max-width:640px;margin:0 auto;padding:24px 20px 0}
 
   footer{margin-top:36px;padding:22px 20px;background:var(--tinta);color:#fff;text-align:center;font-size:14px}
 
@@ -78,28 +112,34 @@
 <header class="papan">
   <p class="lokasi">Driyorejo, Gresik</p>
   <h1>Toko Sembako Kita</h1>
-  <p class="tagline">Beras, Minyak, Gas, dan Galon. Pesan Lewat WhatsApp, Kami Antar, S&K Berlaku.</p>
-  <p class="status" id="status">Buka Setiap Hari, 06:00 sampai 21:00</p>
+  <p class="tagline">Beras, Minyak, Gas, dan Galon. Pesan Lewat WhatsApp, Kami Antar, S&amp;K Berlaku.</p>
+  <p class="status" id="status">Buka Setiap Hari, 06:00 - 21:00</p>
   <div class="aksi">
-    <a class="btn btn-wa" href="https://wa.me/6289653793837?text=Halo%20Toko%20Sembako%20Kita%2C%20saya%20mau%20pesan%20barang">Pesan lewat WhatsApp</a>
+    <a class="btn btn-wa" href="https://wa.me/6289653793837" data-pesan="pesan barang">Pesan lewat WhatsApp</a>
     <a class="btn btn-peta" href="https://www.google.com/maps/search/?api=1&amp;query=Toko+Sembako+Kita+Mojosarirejo+Driyorejo+Gresik">Lihat lokasi</a>
   </div>
 </header>
 
 <main>
+
+  <figure class="foto">
+    <img src="foto-toko.jpg" alt="Tampak depan Toko Sembako Kita" loading="lazy"
+      onerror="this.closest('figure').remove()">
+  </figure>
+
   <section>
     <h2>Daftar belanja</h2>
     <ul class="daftar">
-      <li>Beras</li>
-      <li>Minyak goreng</li>
-      <li>Telur</li>
-      <li>Gula</li>
-      <li>Air Galon</li>
-      <li>Gas LPG</li>
-      <li>Air Minum Dalam Kemasan</li>
-      <li>Snack</li>
-      <li>Sabun cuci</li>
-      <li>Dan Kebutuhan Harian Lainnya</li>
+      <li><a href="https://wa.me/6289653793837" data-pesan="pesan Beras">Beras</a></li>
+      <li><a href="https://wa.me/6289653793837" data-pesan="pesan Minyak goreng">Minyak goreng</a></li>
+      <li><a href="https://wa.me/6289653793837" data-pesan="pesan Telur">Telur</a></li>
+      <li><a href="https://wa.me/6289653793837" data-pesan="pesan Gula">Gula</a></li>
+      <li><a href="https://wa.me/6289653793837" data-pesan="pesan Air galon"><span>Air galon<small>Aqua, Cleo, Le Minerale</small></span></a></li>
+      <li><a href="https://wa.me/6289653793837" data-pesan="pesan Gas LPG">Gas LPG</a></li>
+      <li><a href="https://wa.me/6289653793837" data-pesan="pesan Air minum kemasan">Air minum kemasan</a></li>
+      <li><a href="https://wa.me/6289653793837" data-pesan="pesan Snack">Snack</a></li>
+      <li><a href="https://wa.me/6289653793837" data-pesan="pesan Sabun cuci">Sabun cuci</a></li>
+      <li><a class="tanya" href="https://wa.me/6289653793837" data-pesan="tanya barang lainnya">Dan kebutuhan harian lainnya</a></li>
     </ul>
   </section>
 
@@ -107,20 +147,20 @@
     <h2>Layanan</h2>
     <dl class="layanan">
       <dt>Antar</dt>
-      <dd>Gratis, S&amp;K Berlaku. Tanyakan syaratnya lewat WhatsApp.</dd>
+      <dd>Gratis, S&amp;K berlaku. Tanyakan syaratnya lewat WhatsApp.</dd>
       <dt>Bayar</dt>
-      <dd>Tunai, Transfer, atau QRIS</dd>
+      <dd>Tunai, transfer, atau QRIS</dd>
       <dt>Buka</dt>
-      <dd>Setiap Hari, 06:00 sampai 21:00</dd>
+      <dd>Setiap hari, 06:00 sampai 21:00</dd>
     </dl>
   </section>
 
   <section>
     <h2>Cara pesan</h2>
     <ol class="langkah">
-      <li>Kirim daftar belanjamu lewat WhatsApp.</li>
+      <li>Ketuk barang di daftar belanja, atau kirim daftar belanjamu lewat WhatsApp.</li>
       <li>Kami siapkan barangnya dan kabari total belanja.</li>
-      <li>Barang diantar. Bayar tunai, Transfer, atau QRIS.</li>
+      <li>Barang diantar. Bayar tunai, transfer, atau QRIS.</li>
     </ol>
   </section>
 
@@ -135,21 +175,44 @@
       src="https://www.google.com/maps?q=Toko+Sembako+Kita+Mojosarirejo+Driyorejo+Gresik&amp;output=embed"></iframe>
     <a class="btn btn-peta" href="https://www.google.com/maps/search/?api=1&amp;query=Toko+Sembako+Kita+Mojosarirejo+Driyorejo+Gresik">Buka di Google Maps</a>
   </section>
+
+  <div class="bagikan">
+    <button class="btn btn-peta" id="bagikan" type="button" hidden>Bagikan Halaman Ini</button>
+  </div>
+
 </main>
 
 <footer>&copy; Toko Sembako Kita, Driyorejo, Gresik</footer>
 
 <div class="bar">
-  <a class="btn btn-wa" href="https://wa.me/6289653793837?text=Halo%20Toko%20Sembako%20Kita%2C%20saya%20mau%20pesan%20barang">Pesan lewat WhatsApp</a>
+  <a class="btn btn-wa" href="https://wa.me/6289653793837" data-pesan="pesan barang">Pesan lewat WhatsApp</a>
 </div>
 
 <script>
   (function(){
+    var NO="6289653793837";
+    var AWAL="Halo Toko Sembako Kita, saya mau ";
+
+    // Isi pesan WhatsApp otomatis untuk setiap tombol dan barang
+    var daftar=document.querySelectorAll("[data-pesan]");
+    for(var i=0;i<daftar.length;i++){
+      daftar[i].href="https://wa.me/"+NO+"?text="+encodeURIComponent(AWAL+daftar[i].getAttribute("data-pesan"));
+    }
+
+    // Status buka atau tutup (jam Indonesia bagian barat)
     try{
       var jam=parseInt(new Intl.DateTimeFormat("en-GB",{hour:"numeric",hourCycle:"h23",timeZone:"Asia/Jakarta"}).format(new Date()),10);
-      var el=document.getElementById("status");
-      el.textContent=(jam>=6&&jam<21)?"Sedang Buka Sampai Pukul 21:00":"Sedang Tutup, Buka Lagi Pukul 06:00";
+      document.getElementById("status").textContent=(jam>=6&&jam<21)?"Sedang Buka Sampai Pukul 21:00":"Sedang Tutup, Buka Lagi Pukul 06:00";
     }catch(e){}
+
+    // Tombol bagikan, hanya muncul di perangkat yang mendukung
+    var tombol=document.getElementById("bagikan");
+    if(navigator.share){
+      tombol.hidden=false;
+      tombol.addEventListener("click",function(){
+        navigator.share({title:document.title,url:location.href}).catch(function(){});
+      });
+    }
   })();
 </script>
 </body>
