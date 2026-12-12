@@ -3,85 +3,154 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Toko Sembako Kita - Driyorejo, Gresik</title>
-<meta name="description" content="Toko Sembako Kita di Driyorejo, Gresik. Beras, minyak, gas LPG, air galon, telur, gula dan kebutuhan harian lainnya. Buka setiap hari 06.00-21.00, pengiriman gratis (S&K berlaku).">
+<title>Toko Sembako Kita, Driyorejo Gresik</title>
+<meta name="description" content="Toko Sembako Kita di Driyorejo, Gresik. Beras, minyak, telur, gula, gas LPG, air galon dan kebutuhan harian lainnya. Buka setiap hari 06.00 sampai 21.00. Pengiriman gratis, S&K berlaku.">
+<meta property="og:title" content="Toko Sembako Kita, Driyorejo Gresik">
+<meta property="og:description" content="Beras, minyak, gas LPG, dan air galon. Pesan lewat WhatsApp, kami antar.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
+  :root{--kuning:#FFC62B;--merah:#A31F17;--tinta:#1A2330;--abu:#F5F5F2;--wa:#167A43}
   *{box-sizing:border-box}
-  body{font-family:Arial,sans-serif;margin:0;color:#222;background:#f4f7f4;line-height:1.6}
-  header{background:#2e7d32;color:#fff;text-align:center;padding:44px 16px 36px}
-  header h1{margin:0 0 8px;font-size:30px}
-  header p{margin:0;font-size:17px}
-  .buka{display:inline-block;margin-top:16px;background:#fff;color:#2e7d32;
-    padding:6px 14px;border-radius:20px;font-weight:bold;font-size:14px}
-  section{max-width:640px;margin:0 auto;padding:22px 16px}
-  h2{color:#2e7d32;margin:0 0 12px}
-  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .item{background:#fff;border-radius:10px;padding:14px;text-align:center;
-    box-shadow:0 1px 3px rgba(0,0,0,.08)}
-  .item span{display:block;font-size:28px}
-  .kotak{background:#fff;border-radius:10px;padding:16px;
-    box-shadow:0 1px 3px rgba(0,0,0,.08)}
-  .kotak p{margin:6px 0}
-  .tombol{display:block;text-align:center;padding:14px;border-radius:10px;
-    text-decoration:none;font-weight:bold;margin-top:10px}
-  .wa{background:#25d366;color:#fff}
-  .peta{background:#fff;color:#2e7d32;border:2px solid #2e7d32}
-  .kecil{font-size:13px;color:#666}
-  footer{text-align:center;color:#777;padding:24px 16px;font-size:14px}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--tinta);background:#fff;line-height:1.6;font-size:17px;padding-bottom:88px}
+
+  .kanopi{height:16px;background:repeating-linear-gradient(90deg,var(--merah) 0 28px,#fff 28px 56px)}
+
+  .papan{background:var(--kuning);padding:36px 20px 40px;text-align:center;border-bottom:6px solid var(--tinta)}
+  .lokasi{margin:0 0 6px;font-weight:700}
+  h1{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;
+    font-size:clamp(40px,13vw,76px);line-height:.95;margin:0 0 14px;
+    color:var(--merah);text-transform:uppercase;text-shadow:2px 2px 0 #fff}
+  .tagline{max-width:30ch;margin:0 auto 16px;font-size:19px}
+  .status{display:inline-block;background:var(--tinta);color:#fff;padding:6px 14px;
+    border-radius:999px;font-size:15px;margin:0 0 22px}
+  .aksi{display:grid;gap:10px;max-width:420px;margin:0 auto}
+
+  .btn{display:block;padding:14px 18px;border-radius:10px;font-weight:700;
+    text-decoration:none;text-align:center;font-size:18px}
+  .btn-wa{background:var(--wa);color:#fff}
+  .btn-peta{background:#fff;color:var(--tinta);border:2px solid var(--tinta)}
+  a:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+
+  main section{max-width:640px;margin:0 auto;padding:34px 20px 6px}
+  h2{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:26px;margin:0 0 14px}
+
+  .daftar{list-style:none;margin:0;padding:6px 18px;background:var(--abu);border-radius:12px}
+  .daftar li{display:flex;align-items:baseline;gap:12px;padding:11px 0;border-bottom:2px dotted #b9b9b0}
+  .daftar li:last-child{border-bottom:0}
+  .daftar li::before{content:"";flex:none;width:16px;height:16px;border:2px solid var(--tinta);
+    border-radius:3px;transform:translateY(2px)}
+  .daftar small{margin-left:auto;color:#4a5560;font-size:14px;text-align:right}
+
+  .layanan{margin:0;display:grid;grid-template-columns:110px 1fr;border-bottom:2px solid var(--tinta)}
+  .layanan dt{font-weight:700;padding:12px 0;border-top:2px solid var(--tinta)}
+  .layanan dd{margin:0;padding:12px 0;border-top:2px solid var(--tinta)}
+
+  .langkah{counter-reset:l;list-style:none;margin:0;padding:0}
+  .langkah li{counter-increment:l;display:grid;grid-template-columns:36px 1fr;gap:14px;padding:10px 0;align-items:start}
+  .langkah li::before{content:counter(l);background:var(--kuning);border:2px solid var(--tinta);
+    border-radius:50%;width:36px;height:36px;display:grid;place-items:center;font-weight:700}
+
+  address{font-style:normal}
+  .peta iframe{width:100%;height:260px;border:0;border-radius:12px;margin:14px 0 12px;background:var(--abu)}
+
+  footer{margin-top:36px;padding:22px 20px;background:var(--tinta);color:#fff;text-align:center;font-size:14px}
+
+  .bar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    background:#fff;border-top:2px solid var(--tinta);z-index:10}
+  .bar .btn{max-width:640px;margin:0 auto}
+
+  @media(min-width:700px){
+    body{padding-bottom:0}
+    .bar{display:none}
+    .aksi{grid-template-columns:1fr 1fr}
+  }
 </style>
 </head>
 <body>
 
-<header>
+<div class="kanopi" aria-hidden="true"></div>
+
+<header class="papan">
+  <p class="lokasi">Driyorejo, Gresik</p>
   <h1>Toko Sembako Kita</h1>
-  <p>Lengkap, harga bersahabat, diantar sampai rumah</p>
-  <div class="buka">Buka setiap hari, 06.00 - 21.00</div>
+  <p class="tagline">Beras, minyak, gas, dan galon. Pesan lewat WhatsApp, kami antar.</p>
+  <p class="status" id="status">Buka setiap hari, 06.00 sampai 21.00</p>
+  <div class="aksi">
+    <a class="btn btn-wa" href="https://wa.me/6289653793837?text=Halo%20Toko%20Sembako%20Kita%2C%20saya%20mau%20pesan%20barang">Pesan lewat WhatsApp</a>
+    <a class="btn btn-peta" href="https://www.google.com/maps/search/?api=1&amp;query=Toko+Sembako+Kita+Mojosarirejo+Driyorejo+Gresik">Lihat lokasi</a>
+  </div>
 </header>
 
-<section>
-  <a class="tombol wa" href="https://wa.me/6289653793837?text=Halo%20Toko%20Sembako%20Kita%2C%20saya%20mau%20pesan%20barang">
-    Pesan lewat WhatsApp
-  </a>
-</section>
+<main>
+  <section>
+    <h2>Daftar belanja</h2>
+    <ul class="daftar">
+      <li>Beras</li>
+      <li>Minyak goreng</li>
+      <li>Telur</li>
+      <li>Gula</li>
+      <li>Air galon <small>Aqua, Cleo, Le Minerale</small></li>
+      <li>Gas LPG</li>
+      <li>Air minum kemasan</li>
+      <li>Snack</li>
+      <li>Sabun cuci</li>
+      <li>Dan kebutuhan harian lainnya</li>
+    </ul>
+  </section>
 
-<section>
-  <h2>Yang Kami Jual</h2>
-  <div class="grid">
-    <div class="item"><span>🍚</span>Beras</div>
-    <div class="item"><span>🛢️</span>Minyak Goreng</div>
-    <div class="item"><span>🥚</span>Telur</div>
-    <div class="item"><span>🍬</span>Gula</div>
-    <div class="item"><span>💧</span>Air Galon<br><small>Aqua, Cleo, Le Minerale</small></div>
-    <div class="item"><span>🔥</span>Gas LPG</div>
-    <div class="item"><span>🥤</span>Air Minum Kemasan</div>
-    <div class="item"><span>🍪</span>Snack</div>
-    <div class="item"><span>🧼</span>Sabun Cuci</div>
-    <div class="item"><span>🛒</span>Dan kebutuhan harian lainnya</div>
-  </div>
-</section>
+  <section>
+    <h2>Layanan</h2>
+    <dl class="layanan">
+      <dt>Antar</dt>
+      <dd>Gratis, S&amp;K berlaku. Tanyakan syaratnya lewat WhatsApp.</dd>
+      <dt>Bayar</dt>
+      <dd>Tunai, transfer, atau QRIS</dd>
+      <dt>Buka</dt>
+      <dd>Setiap hari, 06.00 sampai 21.00</dd>
+    </dl>
+  </section>
 
-<section>
-  <h2>Layanan</h2>
-  <div class="kotak">
-    <p><strong>Pengiriman gratis</strong> (S&amp;K berlaku)</p>
-    <p><strong>Pembayaran:</strong> tunai, transfer, dan QRIS</p>
-    <p class="kecil">Tanyakan syarat pengiriman gratis lewat WhatsApp.</p>
-  </div>
-</section>
+  <section>
+    <h2>Cara pesan</h2>
+    <ol class="langkah">
+      <li>Kirim daftar belanjamu lewat WhatsApp.</li>
+      <li>Kami siapkan barangnya dan kabari total belanja.</li>
+      <li>Barang diantar. Bayar tunai, transfer, atau QRIS.</li>
+    </ol>
+  </section>
 
-<section>
-  <h2>Lokasi</h2>
-  <div class="kotak">
-    <p>The Fazza DV 20 No. 18 (dekat UMKM)<br>
-    Kel. Mojosarirejo, Kec. Driyorejo<br>
-    Kab. Gresik 61177</p>
-  </div>
-  <a class="tombol peta" href="https://www.google.com/maps/search/?api=1&amp;query=Toko+Sembako+Kita+Mojosarirejo+Driyorejo+Gresik">
-    Lihat di Google Maps
-  </a>
-</section>
+  <section class="peta">
+    <h2>Lokasi</h2>
+    <address>
+      The Fazza DV 20 No. 18 (dekat UMKM)<br>
+      Kel. Mojosarirejo, Kec. Driyorejo<br>
+      Kab. Gresik 61177
+    </address>
+    <iframe title="Peta lokasi Toko Sembako Kita" loading="lazy"
+      src="https://www.google.com/maps?q=Toko+Sembako+Kita+Mojosarirejo+Driyorejo+Gresik&amp;output=embed"></iframe>
+    <a class="btn btn-peta" href="https://www.google.com/maps/search/?api=1&amp;query=Toko+Sembako+Kita+Mojosarirejo+Driyorejo+Gresik">Buka di Google Maps</a>
+  </section>
+</main>
 
 <footer>&copy; Toko Sembako Kita, Driyorejo, Gresik</footer>
 
+<div class="bar">
+  <a class="btn btn-wa" href="https://wa.me/6289653793837?text=Halo%20Toko%20Sembako%20Kita%2C%20saya%20mau%20pesan%20barang">Pesan lewat WhatsApp</a>
+</div>
+
+<script>
+  (function(){
+    try{
+      var jam=parseInt(new Intl.DateTimeFormat("en-GB",{hour:"numeric",hourCycle:"h23",timeZone:"Asia/Jakarta"}).format(new Date()),10);
+      var el=document.getElementById("status");
+      el.textContent=(jam>=6&&jam<21)?"Sedang buka sampai pukul 21.00":"Sedang tutup, buka lagi pukul 06.00";
+    }catch(e){}
+  })();
+</script>
 </body>
 </html>
